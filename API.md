@@ -1,5 +1,7 @@
 # C-BAS API methods
 C-BAS is fully compliant with GENI Common Federation API version 2. In addition, C-BAS supports following method calls:
+
+## Slice Authority (SA) API methods
 ``` python
 """
 Verifies if given slice credential is valid. If successful, a list of privileges 
@@ -61,3 +63,33 @@ Return:
 def update_credentials_for_member(member_urn, certificate, credentials, options)    
 ```    
 
+## Member Authority (MA) API methods
+``` python
+"""
+Verifies if given certificate is valid and Trusted by this C-BAS instance. It is intended for use 
+with login mechanism, e.g., certificate based login in Expedient.
+
+Arguments:
+   cert_to_verify: certificate to verify
+   certificate: Certificate of the method calling entity
+   credentials: Credentials of the method calling entity
+
+Return:
+Error message in case of failure.
+"""
+def verify_certificate(cert_to_verify, certificate, credentials):
+```
+``` python
+"""
+Returns an updated Certificate Revocation List (CRL). That must be used in conjunction
+with certificate and credential verification process.
+
+Arguments:
+   certificate: Certificate of the method calling entity
+   credentials: Credentials of the method calling entity
+
+Return:
+CRL in PEM format digitally signed by MA
+"""
+def get_crl(certificate, credentials)
+```
