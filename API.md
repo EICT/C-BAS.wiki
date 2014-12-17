@@ -1,5 +1,5 @@
 # C-BAS API methods
-C-BAS is fully compliant with GENI Common Federation API version 2. In addition, C-BAS supports following method calls:
+C-BAS is fully compliant with GENI Common Federation API version [v2](http://groups.geni.net/geni/wiki/CommonFederationAPIv2). In addition, C-BAS supports following method calls:
 
 ## Slice Authority (SA) API methods
 ``` python
