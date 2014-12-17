@@ -39,3 +39,13 @@ The test scripts assume that there are test certificates and credentials in `tes
 
 * Please see the `ofed` - `plugin.py` for considerations on how to protect information regarding authZ.
 * Ohouse will support both [v1](http://groups.geni.net/geni/wiki/CommonFederationAPIv1) and [v2](http://groups.geni.net/geni/wiki/CommonFederationAPIv2) of the Uniform Clearinghouse API. This is realized through different service endpoints for each version.
+
+## FELIX Setup
+After going through above installation procedure, please perform following steps
+* Generate certificates if you have not done yet, i.e., run script available at `test/creds/gen-certs.sh`.
+* Copy credentials to Expedient's FAPI credentials directory, i.e.,
+   `cp test/creds/expedient* /opt/felix/expedient/src/python/expedient/clearinghouse/fapi/creds/`
+
+* Run C-BAS server forever from Ohouse directory: `python src/main.py`
+* Now login to Expedient using username & password and download your certificate & private key available under `Account->Manage certificates`  
+* Once you have certificate and private key downloaded, logout of Expedient and login again choosing certificate based login option.
