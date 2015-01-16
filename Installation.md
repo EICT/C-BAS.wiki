@@ -1,14 +1,16 @@
 #Installation guide
 
-### Environment
+## Dependencies
 
-This software is based on AMsoil, please refer to the [installation guide there](https://github.com/fp7-ofelia/amsoil/wiki/Installation).  
-Please follow at least the "Base" and "Plugins" steps.
+### Linux Packages
+* [Swig](http://www.swig.org/) (needed for the M2Crypto Python package)
+* MongoDB(mongodb.org) database running on the local host and default port
+* Python-pip
+* Python-dev
+* Libffi-dev
+* Xmlsec1
 
-### Dependencies
-
-Please install [Swig](http://www.swig.org/) (needed for the M2Crypto Python package). Ohouse currently relies on a [MongoDB](mongodb.org) database running on the local host (and default port).
-
+### Python Packages
 Python dependencies can then be installed using `pip install -r requirements.txt`.  
 
 ## Run
