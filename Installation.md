@@ -4,8 +4,8 @@
 
 ### Linux Packages
 * [Swig](http://www.swig.org/) (needed for the M2Crypto Python package)
-* MongoDB(mongodb.org) database running on the local host and default port
-* Python-pip
+* [MongoDB](mongodb.org) database running on the local host and default port
+* Python-pip is required to install Python packages in next step
 * Python-dev
 * Libffi-dev
 * Xmlsec1
@@ -40,7 +40,7 @@ The test scripts assume that there are test certificates and credentials in `tes
 ## Architectural decisions
 
 * Please see the `ofed` - `plugin.py` for considerations on how to protect information regarding authZ.
-* Ohouse will support both [v1](http://groups.geni.net/geni/wiki/CommonFederationAPIv1) and [v2](http://groups.geni.net/geni/wiki/CommonFederationAPIv2) of the Uniform Clearinghouse API. This is realized through different service endpoints for each version.
+* C-BAS will support both [v1](http://groups.geni.net/geni/wiki/CommonFederationAPIv1) and [v2](http://groups.geni.net/geni/wiki/CommonFederationAPIv2) of the Uniform Clearinghouse API. This is realized through different service endpoints for each version.
 
 ## FELIX Setup
 After going through above installation procedure, please perform following steps
