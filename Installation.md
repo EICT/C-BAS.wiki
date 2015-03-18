@@ -15,7 +15,7 @@ Python dependencies can then be installed using `pip install -r requirements.txt
 
 Fire up the server via `python src/main.py` and install the packages which are not found.
 
-Note that sometimes the output is only given to the log in `log/amsoil.log`.
+Note that sometimes the output is only given to the log in `log/eisoil.log`.
 
 ### Additional
 
