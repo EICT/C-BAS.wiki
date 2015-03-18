@@ -46,6 +46,6 @@ After going through above installation procedure, please perform following steps
 * Copy credentials to Expedient's FAPI credentials directory, i.e.,
    `cp test/creds/expedient* /opt/felix/ocf/expedient/src/python/expedient/clearinghouse/fapi/creds/`
 
-* Run C-BAS server forever from Ohouse directory: `python src/main.py`
+* Run C-BAS server forever from cbas directory: `python src/main.py`
 * Now login to Expedient using username & password and download your certificate & private key available under `Account->Manage certificates`  
 * Once you have certificate and private key downloaded, logout of Expedient and login again choosing certificate based login option.
