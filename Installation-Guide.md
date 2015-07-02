@@ -2,7 +2,7 @@
 
 ## Linux Packages
 * [Swig](http://www.swig.org/) (needed for the M2Crypto Python package)
-* [MongoDB](mongodb.org) database running on the local host and default port
+* [MongoDB](http://mongodb.org) database running on the local host and default port
 * Python-pip, Python-dev and Libffi-dev are required to install Python packages in next step
 * Xmlsec1 is used to digitally sign XML documents 
 
