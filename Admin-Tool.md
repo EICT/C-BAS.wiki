@@ -1,5 +1,5 @@
 ## Introduction
-In order to facilitate administrative tasks for C-BAS, a Java based application has been developed. This standalone application (named C-BAS Admin Tool) offers a way to manage C-BAS members, slices and projects. In addition, its future release would include a tool to allow browsing through C-BAS event logs.
+In order to facilitate administrative tasks for C-BAS, a Java based application has been provided. This standalone application (named **C-BAS Admin Tool**) offers a way to manage C-BAS members, slices and projects. In addition, its future release would include a tool for browsing through C-BAS event logs.
 
 ## Installation
 This is a self contained application that does not require any package installation except [Jave Runtime Environment](http://www.oracle.com/technetwork/java/javase/downloads/index.html). The source code is available under `javaadmintool` folder in the C-BAS repository. In addition, a compiled binary (`jar` file) can be found at `javaadmintool/bin/admintool.jar`
