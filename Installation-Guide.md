@@ -44,7 +44,7 @@ mongo
 # Set into proper database
 >>> use ohouse
 # Delete database
->>> db.dropDatabase()
+>>> db.sa.drop()
    ```
 
 ## Additional
