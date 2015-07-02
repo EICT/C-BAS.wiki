@@ -6,5 +6,5 @@
 * **Clients**
     * [Admin Tool](https://github.com/EICT/C-BAS/wiki/Admin-Tool)
     * [OMNI](https://github.com/EICT/C-BAS/wiki/omni)
-    * [JFed](https://github.com/EICT/C-BAS/wiki/jfed)
+    * [jFed](https://github.com/EICT/C-BAS/wiki/jfed)
     * [Expedient](https://github.com/EICT/C-BAS/wiki/expedient)
