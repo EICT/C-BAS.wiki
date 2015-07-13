@@ -4,7 +4,7 @@ C-BAS is a certificate-based AAA architecture for SDN experimental facilities, w
 C-BAS takes advantage and consolidates the know-how from several years of experience in SDN testbed development.
 
 ##Publications
-Interested readers should consider reviewing the following papers, which overview C-BAS architecture and implmentation as well as presents a migration path for its introduction in larger scale in SDN experimentatl facilities.
+Interested readers should consider reviewing the following papers, which overview C-BAS architecture and implementation as well as presents a migration path for its introduction in larger scale in SDN experimental facilities.
 
 * Umar Toseef, Adel Zaalouk, Tom Rothe, Matthew Broadbent, and Kostas Pentikousis, "C-BAS: Certificate-based AAA for SDN Experimental Facilities", Proc. EWSDN 2014, Budapest, Hungary, September 2014. Preprint available at http://www.fp7-alien.eu/files/publications/EWSDN2014-ALIEN-CBAS.pdf
 
