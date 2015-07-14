@@ -21,7 +21,6 @@ Python dependencies can then be installed using `pip install -r requirements.txt
     * The `deploy/supplementary_fields.json.example` to `deploy/supplimentary_fields.json` 
 * Change C-BAS host name
    * In file `src/plugins/flaskrpcs/plugin.py` (line #19, under the config key `flask.cbas_hostname`)
-   * In file `deploy/registry.json` (lines #27, #34 under the config key `service_urn`)
 * Generate certificates by running script available at `test/creds/gen-certs.sh` (**IMPORTANT**: When asked for C-BAS hostname/authority, provide the same input as you gave in above step)
 
    ```
@@ -33,7 +32,7 @@ sh test/creds/gen-certs.sh
 
 # Run
 
-Fire up the server via `python src/main.py` and install any packages which are not found.
+Fire up the server via `python src/main.py` and install any packages which are not found. Alternatively, server may also be run using daemon script `cbas.sh`.
 
 Note that sometimes the output is only given to the log in `log/eisoil.log`.
 
