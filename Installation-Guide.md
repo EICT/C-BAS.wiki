@@ -4,7 +4,11 @@
 * [Swig](http://www.swig.org/) (needed for the M2Crypto Python package)
 * [MongoDB](http://mongodb.org) database running on the local host and default port
 * Python-pip, Python-dev and Libffi-dev are required to install Python packages in next step
-* Xmlsec1 is used to digitally sign XML documents 
+* Xmlsec1 is used to digitally sign XML documents
+
+For Debian and Ubuntu distributions following command should install above packages
+
+`apt-get install swig mongodb python-pip python-dev libffi-dev xmlsec1 git`
 
 ## Python Packages
 Python dependencies can then be installed using `pip install -r requirements.txt`.  
