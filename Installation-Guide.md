@@ -19,13 +19,11 @@ Python dependencies can then be installed using `pip install -r requirements.txt
     * The `deploy/config.json.example` to `deploy/config.json` 
     * The `deploy/registry.json.example` to `deploy/registry.json` 
     * The `deploy/supplementary_fields.json.example` to `deploy/supplimentary_fields.json` 
-* Change C-BAS host name
-   * In file `src/plugins/flaskrpcs/plugin.py` (line #19, under the config key `flask.cbas_hostname`)
-* Generate certificates by running script available at `test/creds/gen-certs.sh` (**IMPORTANT**: When asked for C-BAS hostname/authority, provide the same input as you gave in above step)
+* Generate certificates by running script available at `test/creds/gen-certs.sh` 
 
    ```
 # Move to path where C-BAS is installed
-cd <path to C-BAS>
+cd <path_to_C-BAS>
 # Run script from there
 sh test/creds/gen-certs.sh
    ```
