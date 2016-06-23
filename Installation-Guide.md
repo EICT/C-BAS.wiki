@@ -8,7 +8,7 @@
 
 For Debian and Ubuntu distributions following command should install above packages
 
-`apt-get install swig mongodb python-pip python-dev libffi-dev xmlsec1 git`
+`apt-get install swig mongodb python-pip python-dev libffi-dev xmlsec1 git libssl-dev`
 
 ## Python Packages
 Python dependencies can then be installed using `pip install -r requirements.txt`.  
